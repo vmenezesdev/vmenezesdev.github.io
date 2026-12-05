@@ -10,7 +10,7 @@ This site is my ==***digital garden***==.
 
 Aside STEM, I like to study many other topics such as pop culture, history, economy, game theory, occult philosophy, and many others. Don't be afraid to nerd out about any topic!
 
-Let's talk? My e-mail is viniciusmonte2010@gmail.com. Also, my professional username is @vmenezesdev on all socia media.
+Let's talk? My e-mail is viniciusmonte2010@gmail.com. Also, my professional username is @vmenezesdev on all social media.
 # 🇧🇷
 Me chamo Vinícius, 23 anos. Estudo e faço software há 9 anos e 
 estou concluindo engenharia de computação no IFCE. 
