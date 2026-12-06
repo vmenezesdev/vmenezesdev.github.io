@@ -16,4 +16,4 @@ To learn more about the community, maybe even join it, access the [website](http
 
 # Gallery
 
-![[Pasted image 20261206131634.png]]
+![[legalmind-opengraph-shot.png]]
