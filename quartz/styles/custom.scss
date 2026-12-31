@@ -1,3 +1,50 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+:root {
+    --galeria-gap: .5rem;
+}
+
+// mude só este valor
+
+// cada imagem vem dentro de um <span>
+article .image-embed {
+    display: block;
+}
+
+article p img {
+    display: block;
+    margin: 0;
+}
+
+article p:has(img) {
+    margin-block: var(--galeria-gap);
+}
+
+.callout[data-callout="gallery"] {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: var(--galeria-gap) 0;
+
+    .callout-title {
+        display: none;
+    }
+
+    br {
+        display: none;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        margin: 0 0 var(--galeria-gap);
+        break-inside: avoid;
+    }
+}
+
+article .callout[data-callout="gallery"] p {
+    columns: 2 180px;
+    column-gap: var(--galeria-gap);
+    margin: 0 0 calc(-1 * var(--galeria-gap));
+}

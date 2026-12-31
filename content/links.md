@@ -8,3 +8,4 @@ title: Links
 - [LinkedIn](https://www.linkedin.com/in/vmenezesdev/)
 - [GitHub](https://github.com/vmenezesdev)
 - [YouTube](https://www.youtube.com/@vmenezesdev)
+- [X (Twitter)](https://x.com/vmenezesdev)
