@@ -1,10 +1,10 @@
 ---
 title: Hi there! Opa!
 ---
-![[profile.jpg|100x100]]
-
 # 🇺🇸
 My name is Vinícius, 23. I've been studying and building software for the last 9 years and I'm currently finishing a bachelor course in computer engineering.
+
+![[profile.jpg|100x100]]
 
 This site is my ==***digital garden***==.
 
