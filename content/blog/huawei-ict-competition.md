@@ -1,5 +1,5 @@
 ---
-title: Sobre a Huawei ICT Competition
+title: Huawei ICT Competition
 ---
 ![[01-huawei-premiacao.webp|600]]
 

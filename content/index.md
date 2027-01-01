@@ -14,7 +14,7 @@ Some key info about me:
 - I cofounded [[defendame|DefendaMe]], an AI-powered platform for legal documents and digital evidence. The other founders are lawyers and forensics experts;
 - I spent 5 years at an R&D institute called Instituto Iracema alongside my IT and computer engineering studies. There I contributed to 8 projects spanning fields like medical imaging, clinical software and water/gas smart metering. Iracema's partners included companies such as Siemens Healthineers, Canon Medical and Huawei;
 - [[google-embaixadores|I was a Google Student Ambassador for the 2026 Brazilian edition of the program]];
-- I got 2nd place in the nationals for the Huawei ICT Competition (Computing track), 2024 edition;
+- [[huawei-ict-competition|I got 2nd place in the nationals for the Huawei ICT Competition (Computing track), 2024 edition]];
 - The programming languages I mostly work with are Python, TypeScript, Elixir and Dart;
 - I have C2 English according to an [EF SET assessment](https://cert.efset.org/B4bzve). 
 
@@ -32,7 +32,7 @@ Algumas informações-chave sobre mim:
 - Cofundei o DefendaMe, uma plataforma de IA para provas digitais e documentos. Os outros fundadores da startup são advogados e peritos: Gustavo Rabay(também founder da [[legalmind|Legal Mind]], Gabriel Bulhões, Dellano Sousa e Joaquim Neto;
 - Passei 5 anos no Instituto Iracema de Pesquisa e Inovação, conciliando atividades de P&D com os meus estudos. Participei de 8 projetos em domínios como imagens médicas, sistemas clínicos e smart metering de água/gás. Parceiros do Iracema incluíam as empresas Siemens Healthineers, Canon Medical e Huawei;
 - [[google-embaixadores| Fui Embaixador Estudantil do Google na edição brasileira de 2026]];
-- Fui segundo lugar nacional na Huawei ICT Competition 2024, trilha de Computing;
+- [[huawei-ict-competition|Fui segundo lugar nacional na Huawei ICT Competition 2024, trilha de Computing]];
 - Trabalho principalmente com as linguagens Python, TypeScript, Elixir e Dart;
 - Tenho inglês C2 de acordo com o [EF SET](https://cert.efset.org/B4bzve).
 

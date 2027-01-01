@@ -1,5 +1,5 @@
 ---
-title: Visita ao Google Brasil + Sobre o programa de Embaixadores
+title: Visita ao Google Brasil
 ---
 
 ![[11-google-grupo.webp|600]]
