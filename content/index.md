@@ -13,10 +13,10 @@ Some key info about me:
 - I have a software company called Luminiware, where I focus on solutions for the legal sector and privacy;
 - I cofounded DefendaMe, an AI-powered platform for legal documents and digital evidence. The other founders are lawyers and forensics experts;
 - I spent 5 years at an R&D institute called Instituto Iracema alongside my IT and computer engineering studies. There I contributed to 8 projects spanning fields like medical imaging, clinical software and water/gas smart metering. Iracema's partners included companies such as Siemens Healthineers, Canon Medical and Huawei;
-- I was a Google Student Ambassador for the 2026 Brazilian edition of the program;
+- [[google-embaixadores|I was a Google Student Ambassador for the 2026 Brazilian edition of the program]];
 - I got 2nd place in the nationals for the Huawei ICT Competition (Computing track), 2024 edition;
 - The programming languages I mostly work with are Python, TypeScript, Elixir and Dart;
-- I have C2 English according to an EF SET assessment. 
+- I have C2 English according to an [EF SET assessment](https://cert.efset.org/B4bzve). 
 
 Besides STEM, I like to study many other topics such as pop culture, history, economics, game theory and occult philosophy. Don't be afraid to nerd out about any topic!
 
@@ -31,10 +31,10 @@ Algumas informações-chave sobre mim:
 - Tenho uma empresa de software chamada Luminiware, com foco em privacidade e em soluções para o setor jurídico;
 - Cofundei o DefendaMe, uma plataforma de IA para provas digitais e documentos. Os outros fundadores da startup são advogados e peritos: Gustavo Rabay, Gabriel Bulhões, Dellano Sousa e Joaquim Neto;
 - Passei 5 anos no Instituto Iracema de Pesquisa e Inovação, conciliando atividades de P&D com os meus estudos. Participei de 8 projetos em domínios como imagens médicas, sistemas clínicos e smart metering de água/gás. Parceiros do Iracema incluíam as empresas Siemens Healthineers, Canon Medical e Huawei;
-- Fui Embaixador Estudantil do Google na edição brasileira de 2026;
+- [[google-embaixadores| Fui Embaixador Estudantil do Google na edição brasileira de 2026]];
 - Fui segundo lugar nacional na Huawei ICT Competition 2024, trilha de Computing;
 - Trabalho principalmente com as linguagens Python, TypeScript, Elixir e Dart;
-- Tenho inglês C2 de acordo com o EF SET.
+- Tenho inglês C2 de acordo com o [EF SET](https://cert.efset.org/B4bzve).
 
 Fora a parte de exatas, curto muito estudar tópicos como cultura pop, história, economia, teoria dos jogos, filosofia oculta, entre muitos outros. Pode falar comigo sobre qualquer coisa!
 
@@ -51,18 +51,3 @@ Meu e-mail é viniciusmonte2010@gmail.com. Confira minhas redes sociais [[links|
 > The words written on this site are mine; I will not use generative AI here in such manner.
 > 🇧🇷
 > As palavras escritas neste site são minhas, não usarei IA desse modo aqui
-
----
-
-I truly understand in depth topics such as:
-- Computer Science and Software Engineering fundamentals
-- [[Flutter]], [[Dart]], BLoC State Management
-- Elixir, BEAM, Phoenix Framerwork
-- Reactive Programming
-- REST APIs engineering with JS/TS and Python
-
-As a computer engineering student, I also have knowledge on:
-- Digital and Analog Electronics
-- Signal Processing and Control
-- Embedded Systems Engineering
-
