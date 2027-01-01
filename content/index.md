@@ -2,7 +2,7 @@
 title: Vinícius Menezes
 ---
 # In English
-My name is Vinícius. I've been studying and building software for the last 9 years and I'm currently finishing a bachelor's degree in computer engineering.
+My name is Vinícius. I'm a software engineer with 6 years of experience and I'm currently finishing a bachelor's degree in computer engineering.
 
 ![[profile.jpg|100x100]]
 
@@ -11,7 +11,7 @@ This site is my ==***digital garden***==.
 Some key info about me:
 - I've been writing software professionally for the last 6 years;
 - I have a software company called Luminiware, where I focus on solutions for the legal sector and privacy;
-- I cofounded DefendaMe, an AI-powered platform for legal documents and digital evidence. The other founders are lawyers and forensics experts;
+- I cofounded [[defendame|DefendaMe]], an AI-powered platform for legal documents and digital evidence. The other founders are lawyers and forensics experts;
 - I spent 5 years at an R&D institute called Instituto Iracema alongside my IT and computer engineering studies. There I contributed to 8 projects spanning fields like medical imaging, clinical software and water/gas smart metering. Iracema's partners included companies such as Siemens Healthineers, Canon Medical and Huawei;
 - [[google-embaixadores|I was a Google Student Ambassador for the 2026 Brazilian edition of the program]];
 - I got 2nd place in the nationals for the Huawei ICT Competition (Computing track), 2024 edition;
@@ -29,7 +29,7 @@ Este site é meu ==***jardim digital***==.
 Algumas informações-chave sobre mim:
 - Tenho 6 anos de experiência escrevendo software profissionalmente;
 - Tenho uma empresa de software chamada Luminiware, com foco em privacidade e em soluções para o setor jurídico;
-- Cofundei o DefendaMe, uma plataforma de IA para provas digitais e documentos. Os outros fundadores da startup são advogados e peritos: Gustavo Rabay, Gabriel Bulhões, Dellano Sousa e Joaquim Neto;
+- Cofundei o DefendaMe, uma plataforma de IA para provas digitais e documentos. Os outros fundadores da startup são advogados e peritos: Gustavo Rabay(também founder da [[legalmind|Legal Mind]], Gabriel Bulhões, Dellano Sousa e Joaquim Neto;
 - Passei 5 anos no Instituto Iracema de Pesquisa e Inovação, conciliando atividades de P&D com os meus estudos. Participei de 8 projetos em domínios como imagens médicas, sistemas clínicos e smart metering de água/gás. Parceiros do Iracema incluíam as empresas Siemens Healthineers, Canon Medical e Huawei;
 - [[google-embaixadores| Fui Embaixador Estudantil do Google na edição brasileira de 2026]];
 - Fui segundo lugar nacional na Huawei ICT Competition 2024, trilha de Computing;
